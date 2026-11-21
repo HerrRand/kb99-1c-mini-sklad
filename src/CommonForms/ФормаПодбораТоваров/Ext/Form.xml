@@ -66,6 +66,7 @@
 				</CheckBoxField>
 				<InputField name="ТоварыПодбораТовар" id="17">
 					<DataPath>ТоварыПодбора.Товар</DataPath>
+					<ReadOnly>true</ReadOnly>
 					<EditMode>EnterOnInput</EditMode>
 					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 					<ContextMenu name="ТоварыПодбораТоварКонтекстноеМеню" id="18"/>
@@ -73,6 +74,7 @@
 				</InputField>
 				<InputField name="ТоварыПодбораНаименование" id="39">
 					<DataPath>ТоварыПодбора.Наименование</DataPath>
+					<ReadOnly>true</ReadOnly>
 					<EditMode>EnterOnInput</EditMode>
 					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 					<ContextMenu name="ТоварыПодбораНаименованиеКонтекстноеМеню" id="40"/>
@@ -80,6 +82,7 @@
 				</InputField>
 				<InputField name="ТоварыПодбораАртикул" id="23">
 					<DataPath>ТоварыПодбора.Артикул</DataPath>
+					<ReadOnly>true</ReadOnly>
 					<EditMode>EnterOnInput</EditMode>
 					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 					<ContextMenu name="ТоварыПодбораАртикулКонтекстноеМеню" id="24"/>
@@ -87,6 +90,7 @@
 				</InputField>
 				<InputField name="ТоварыПодбораЦена" id="26">
 					<DataPath>ТоварыПодбора.Цена</DataPath>
+					<ReadOnly>true</ReadOnly>
 					<EditMode>EnterOnInput</EditMode>
 					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 					<ContextMenu name="ТоварыПодбораЦенаКонтекстноеМеню" id="27"/>
@@ -94,6 +98,7 @@
 				</InputField>
 				<InputField name="ТоварыПодбораОстаток" id="29">
 					<DataPath>ТоварыПодбора.Остаток</DataPath>
+					<ReadOnly>true</ReadOnly>
 					<EditMode>EnterOnInput</EditMode>
 					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 					<Format>

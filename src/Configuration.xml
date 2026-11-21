@@ -52,7 +52,7 @@
 			<Version/>
 			<UpdateCatalogAddress/>
 			<IncludeHelpInContents>false</IncludeHelpInContents>
-			<UseManagedFormInOrdinaryApplication>false</UseManagedFormInOrdinaryApplication>
+			<UseManagedFormInOrdinaryApplication>true</UseManagedFormInOrdinaryApplication>
 			<UseOrdinaryFormInManagedApplication>false</UseOrdinaryFormInManagedApplication>
 			<AdditionalFullTextSearchDictionaries/>
 			<CommonSettingsStorage/>
@@ -232,7 +232,7 @@
 			<AllowedIncomingShareRequestTypes/>
 			<MainClientApplicationWindowMode>Normal</MainClientApplicationWindowMode>
 			<DefaultInterface/>
-			<DefaultStyle/>
+			<DefaultStyle>Style.СтильМиниСклад</DefaultStyle>
 			<DefaultLanguage>Language.Русский</DefaultLanguage>
 			<BriefInformation/>
 			<DetailedInformation/>
@@ -254,17 +254,39 @@
 			<Subsystem>НСИ</Subsystem>
 			<StyleItem>ФонНетТовара</StyleItem>
 			<StyleItem>ФонЕстьТовар</StyleItem>
-			<CommonModule>ПересчетСуммыДокументов</CommonModule>
+			<StyleItem>ЦветПоложительногоТренда</StyleItem>
+			<StyleItem>ЦветОтрицательногоТренда</StyleItem>
+			<StyleItem>ЦветПредупреждения</StyleItem>
+			<Style>СтильМиниСклад</Style>
+			<CommonPicture>КартинкаМиниСклад</CommonPicture>
+			<CommonPicture>КартинкаНСИ</CommonPicture>
+			<SessionParameter>ТекущийСклад</SessionParameter>
+			<Role>Администратор</Role>
+			<Role>Директор</Role>
+			<Role>Менеджер</Role>
+			<Role>Кладовщик</Role>
+			<Role>Гость</Role>
+			<CommonModule>ПересчетСуммыДокументовКлиент</CommonModule>
 			<CommonModule>НДСКлиент</CommonModule>
+			<CommonModule>РегламентныеЗаданияСервер</CommonModule>
+			<ScheduledJob>УдалениеПомеченныхОбъектов</ScheduledJob>
+			<ScheduledJob>ОбновлениеСтатистикиТоваров</ScheduledJob>
 			<CommonForm>ФормаПодбораТоваров</CommonForm>
+			<CommonForm>ФормаГлавная</CommonForm>
+			<CommonForm>ФормаКладовщика</CommonForm>
+			<CommonForm>ФормаГость</CommonForm>
 			<Catalog>Товары</Catalog>
 			<Catalog>Контрагенты</Catalog>
 			<Catalog>Склады</Catalog>
+			<Catalog>Пользователи</Catalog>
+			<Catalog>СтатистикаТоваров</Catalog>
 			<Document>Поступление</Document>
 			<Document>Реализация</Document>
 			<Enum>ТипКонтрагента</Enum>
 			<Enum>СтавкаНДС</Enum>
 			<Report>ОборотыПоТоварам</Report>
+			<Report>ДвижениеТоваров</Report>
+			<Report>ОстаткиПоТоварам</Report>
 			<AccumulationRegister>ОстаткиТоваров</AccumulationRegister>
 			<AccumulationRegister>Продажи</AccumulationRegister>
 		</ChildObjects>
