@@ -269,6 +269,7 @@
 			<CommonModule>ПересчетСуммыДокументовКлиент</CommonModule>
 			<CommonModule>НДСКлиент</CommonModule>
 			<CommonModule>РегламентныеЗаданияСервер</CommonModule>
+			<HTTPService>СкладAPI</HTTPService>
 			<ScheduledJob>УдалениеПомеченныхОбъектов</ScheduledJob>
 			<ScheduledJob>ОбновлениеСтатистикиТоваров</ScheduledJob>
 			<CommonForm>ФормаПодбораТоваров</CommonForm>

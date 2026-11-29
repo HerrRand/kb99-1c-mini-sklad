@@ -10,7 +10,7 @@
 		</languageInfo>
 	</languageSettings>
 	<columns>
-		<size>8</size>
+		<size>5</size>
 		<columnsItem>
 			<index>0</index>
 			<column>
@@ -38,19 +38,13 @@
 		<columnsItem>
 			<index>4</index>
 			<column>
-				<formatIndex>5</formatIndex>
-			</column>
-		</columnsItem>
-		<columnsItem>
-			<index>5</index>
-			<column>
-				<formatIndex>6</formatIndex>
+				<formatIndex>4</formatIndex>
 			</column>
 		</columnsItem>
 		<columnsItem>
 			<index>7</index>
 			<column>
-				<formatIndex>7</formatIndex>
+				<formatIndex>5</formatIndex>
 			</column>
 		</columnsItem>
 	</columns>
@@ -59,8 +53,27 @@
 		<row>
 			<c>
 				<c>
-					<f>0</f>
-					<tl/>
+					<f>6</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>6</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>6</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>6</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>6</f>
 				</c>
 			</c>
 		</row>
@@ -74,10 +87,20 @@
 					<tl/>
 				</c>
 			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>2</index>
+		<row>
 			<c>
 				<c>
-					<f>0</f>
-					<tl/>
+					<f>7</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>МС</v8:content>
+						</v8:item>
+					</tl>
 				</c>
 			</c>
 			<c>
@@ -86,29 +109,9 @@
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content> Реализация товаров № [Номер] от [Дата]</v8:content>
+							<v8:content> МИНИ СКЛАД</v8:content>
 						</v8:item>
 					</tl>
-				</c>
-			</c>
-		</row>
-	</rowsItem>
-	<rowsItem>
-		<index>2</index>
-		<row>
-			<c>
-				<c>
-					<f>9</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>9</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>0</f>
 				</c>
 			</c>
 		</row>
@@ -117,18 +120,15 @@
 		<index>3</index>
 		<row>
 			<c>
+				<i>1</i>
 				<c>
 					<f>9</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>9</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Товарная накладная № [Номер] от [Дата]</v8:content>
+						</v8:item>
+					</tl>
 				</c>
 			</c>
 		</row>
@@ -138,19 +138,22 @@
 		<row>
 			<c>
 				<c>
-					<f>9</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Покупатель:</v8:content>
-						</v8:item>
-					</tl>
+					<f>10</f>
 				</c>
 			</c>
 			<c>
 				<c>
 					<f>10</f>
-					<parameter>Покупатель</parameter>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>11</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>11</f>
 				</c>
 			</c>
 			<c>
@@ -165,7 +168,74 @@
 		<row>
 			<c>
 				<c>
-					<f>9</f>
+					<f>12</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>12</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>0</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>0</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>0</f>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>6</index>
+		<row>
+			<c>
+				<c>
+					<f>13</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Покупатель:</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>14</f>
+					<parameter>Покупатель</parameter>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>15</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>16</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>17</f>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>7</index>
+		<row>
+			<c>
+				<c>
+					<f>18</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -176,59 +246,64 @@
 			</c>
 			<c>
 				<c>
-					<f>10</f>
+					<f>19</f>
 					<parameter>Склад</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>11</f>
+					<f>20</f>
 					<tl/>
 				</c>
 			</c>
-		</row>
-	</rowsItem>
-	<rowsItem>
-		<index>6</index>
-		<row>
 			<c>
 				<c>
-					<f>9</f>
+					<f>21</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>9</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>9</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>9</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>9</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>9</f>
+					<f>22</f>
 				</c>
 			</c>
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>7</index>
+		<index>8</index>
 		<row>
 			<c>
 				<c>
 					<f>12</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>12</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>12</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>12</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>12</f>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>9</index>
+		<row>
+			<c>
+				<c>
+					<f>23</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -239,18 +314,18 @@
 			</c>
 			<c>
 				<c>
-					<f>12</f>
+					<f>24</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Товар</v8:content>
+							<v8:content>Наименование товара</v8:content>
 						</v8:item>
 					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>12</f>
+					<f>25</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -261,104 +336,24 @@
 			</c>
 			<c>
 				<c>
-					<f>12</f>
+					<f>25</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Цена</v8:content>
+							<v8:content>Цена, ₽</v8:content>
 						</v8:item>
 					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>12</f>
+					<f>25</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Сумма</v8:content>
+							<v8:content>Сумма, ₽</v8:content>
 						</v8:item>
 					</tl>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>9</f>
-				</c>
-			</c>
-		</row>
-	</rowsItem>
-	<rowsItem>
-		<index>8</index>
-		<row>
-			<c>
-				<c>
-					<f>13</f>
-					<parameter>НомерСтроки</parameter>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>13</f>
-					<parameter>Товар</parameter>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>13</f>
-					<parameter>Количество</parameter>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>13</f>
-					<parameter>Цена</parameter>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>13</f>
-					<parameter>Сумма</parameter>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>9</f>
-				</c>
-			</c>
-		</row>
-	</rowsItem>
-	<rowsItem>
-		<index>9</index>
-		<row>
-			<c>
-				<c>
-					<f>9</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>9</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>9</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>9</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>9</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>9</f>
 				</c>
 			</c>
 		</row>
@@ -368,41 +363,32 @@
 		<row>
 			<c>
 				<c>
-					<f>9</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Итого: </v8:content>
-						</v8:item>
-					</tl>
+					<f>26</f>
+					<parameter>НомерСтроки</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>10</f>
-					<parameter>СуммаДокумента</parameter>
+					<f>27</f>
+					<parameter>Товар</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>9</f>
+					<f>28</f>
+					<parameter>Количество</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>9</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Подпись:_________________</v8:content>
-						</v8:item>
-					</tl>
+					<f>28</f>
+					<parameter>Цена</parameter>
 				</c>
 			</c>
 			<c>
-				<i>5</i>
 				<c>
-					<f>9</f>
+					<f>28</f>
+					<parameter>Сумма</parameter>
 				</c>
 			</c>
 		</row>
@@ -410,7 +396,31 @@
 	<rowsItem>
 		<index>11</index>
 		<row>
-			<empty>true</empty>
+			<c>
+				<c>
+					<f>12</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>12</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>12</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>12</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>12</f>
+				</c>
+			</c>
 		</row>
 	</rowsItem>
 	<rowsItem>
@@ -418,50 +428,273 @@
 		<row>
 			<c>
 				<c>
-					<f>0</f>
+					<f>12</f>
 					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>29</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>12</f>
+					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>30</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Итого к оплате: </v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>31</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>[СуммаДокумента] ₽</v8:content>
+						</v8:item>
+					</tl>
 				</c>
 			</c>
 		</row>
 	</rowsItem>
 	<rowsItem>
 		<index>13</index>
-		<indexTo>29</indexTo>
+		<row>
+			<c>
+				<c>
+					<f>1</f>
+					<tl/>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>2</f>
+					<tl/>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>14</index>
+		<row>
+			<c>
+				<c>
+					<f>0</f>
+				</c>
+			</c>
+			<c>
+				<i>2</i>
+				<c>
+					<f>0</f>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>15</index>
+		<row>
+			<c>
+				<c>
+					<f>0</f>
+				</c>
+			</c>
+			<c>
+				<i>2</i>
+				<c>
+					<f>0</f>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>16</index>
+		<row>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отпустил (Поставщик):</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>2</i>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Получил (Покупатель):</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>17</index>
 		<row>
 			<empty>true</empty>
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>30</index>
+		<index>18</index>
 		<row>
 			<c>
-				<i>5</i>
 				<c>
-					<f>14</f>
+					<f>32</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>_____________</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>33</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>_________________________________</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>32</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>__________________________</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>33</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>__________________________</v8:content>
+						</v8:item>
+					</tl>
 				</c>
 			</c>
 		</row>
 	</rowsItem>
+	<rowsItem>
+		<index>19</index>
+		<row>
+			<c>
+				<c>
+					<f>33</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Подпись</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>33</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Расшифровка</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>33</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Подпись</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>33</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Расшифровка</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>20</index>
+		<indexTo>34</indexTo>
+		<row>
+			<empty>true</empty>
+		</row>
+	</rowsItem>
 	<templateMode>true</templateMode>
-	<defaultFormatIndex>15</defaultFormatIndex>
-	<height>31</height>
-	<vgRows>31</vgRows>
+	<defaultFormatIndex>34</defaultFormatIndex>
+	<height>35</height>
+	<vgRows>35</vgRows>
 	<merge>
-		<r>1</r>
-		<c>2</c>
-		<w>5</w>
+		<r>2</r>
+		<c>0</c>
+		<h>1</h>
 	</merge>
 	<merge>
-		<r>10</r>
+		<r>2</r>
+		<c>1</c>
+		<w>3</w>
+	</merge>
+	<merge>
+		<r>3</r>
+		<c>1</c>
+		<w>3</w>
+	</merge>
+	<merge>
+		<r>12</r>
 		<c>3</c>
+		<h>1</h>
+	</merge>
+	<merge>
+		<r>12</r>
+		<c>4</c>
+		<h>1</h>
+	</merge>
+	<merge>
+		<r>16</r>
+		<c>0</c>
 		<w>1</w>
 	</merge>
 	<namedItem xsi:type="NamedItemCells">
 		<name>ЗаголовокТаблицы</name>
 		<area>
 			<type>Rows</type>
-			<beginRow>7</beginRow>
-			<endRow>7</endRow>
+			<beginRow>9</beginRow>
+			<endRow>9</endRow>
 			<beginColumn>-1</beginColumn>
 			<endColumn>-1</endColumn>
 		</area>
@@ -470,8 +703,8 @@
 		<name>Итог</name>
 		<area>
 			<type>Rows</type>
-			<beginRow>9</beginRow>
-			<endRow>10</endRow>
+			<beginRow>11</beginRow>
+			<endRow>19</endRow>
 			<beginColumn>-1</beginColumn>
 			<endColumn>-1</endColumn>
 		</area>
@@ -480,8 +713,8 @@
 		<name>СтрокаТаблицы</name>
 		<area>
 			<type>Rows</type>
-			<beginRow>8</beginRow>
-			<endRow>8</endRow>
+			<beginRow>10</beginRow>
+			<endRow>10</endRow>
 			<beginColumn>-1</beginColumn>
 			<endColumn>-1</endColumn>
 		</area>
@@ -490,8 +723,8 @@
 		<name>Таблица</name>
 		<area>
 			<type>Rows</type>
-			<beginRow>4</beginRow>
-			<endRow>6</endRow>
+			<beginRow>5</beginRow>
+			<endRow>8</endRow>
 			<beginColumn>-1</beginColumn>
 			<endColumn>-1</endColumn>
 		</area>
@@ -501,67 +734,279 @@
 		<area>
 			<type>Rows</type>
 			<beginRow>0</beginRow>
-			<endRow>3</endRow>
+			<endRow>4</endRow>
 			<beginColumn>-1</beginColumn>
 			<endColumn>-1</endColumn>
 		</area>
 	</namedItem>
+	<printSettings>
+		<pageOrientation>Portrait</pageOrientation>
+		<scale>100</scale>
+		<collate>true</collate>
+		<copies>1</copies>
+		<perPage>1</perPage>
+		<topMargin>1000</topMargin>
+		<leftMargin>1000</leftMargin>
+		<bottomMargin>1000</bottomMargin>
+		<rightMargin>1000</rightMargin>
+		<headerSize>1000</headerSize>
+		<footerSize>1000</footerSize>
+		<fitToPage>true</fitToPage>
+		<blackAndWhite>false</blackAndWhite>
+		<printerName>Microsoft Print to PDF</printerName>
+		<paper>9</paper>
+		<paperSource>15</paperSource>
+		<pageWidth>0</pageWidth>
+		<pageHeight>0</pageHeight>
+		<duplexType>UsePrinterSettings</duplexType>
+		<pagePlacementAlternation>Auto</pagePlacementAlternation>
+	</printSettings>
 	<line width="2" gap="false">
 		<v8ui:style xsi:type="v8ui:SpreadsheetDocumentCellLineType">Solid</v8ui:style>
+	</line>
+	<line width="3" gap="false">
+		<v8ui:style xsi:type="v8ui:SpreadsheetDocumentCellLineType">Solid</v8ui:style>
+	</line>
+	<line width="1" gap="false">
+		<v8ui:style xsi:type="v8ui:SpreadsheetDocumentCellLineType">None</v8ui:style>
 	</line>
 	<line width="1" gap="false">
 		<v8ui:style xsi:type="v8ui:SpreadsheetDocumentCellLineType">Solid</v8ui:style>
 	</line>
-	<font faceName="Arial" height="12" bold="true" italic="false" underline="false" strikeout="false" kind="Absolute" scale="100"/>
+	<font faceName="Arial" height="11" bold="true" italic="false" underline="false" strikeout="false" kind="Absolute" scale="100"/>
+	<font faceName="Arial" height="8" bold="true" italic="false" underline="false" strikeout="false" kind="Absolute" scale="100"/>
+	<font faceName="Arial" height="14" bold="true" italic="false" underline="false" strikeout="false" kind="Absolute" scale="100"/>
 	<font faceName="Arial" height="10" bold="false" italic="false" underline="false" strikeout="false" kind="Absolute" scale="100"/>
-	<font faceName="Arial" height="16" bold="false" italic="false" underline="false" strikeout="false" kind="Absolute" scale="100"/>
+	<font faceName="Arial" height="10" bold="true" italic="false" underline="false" strikeout="false" kind="Absolute" scale="100"/>
 	<format>
-		<width>117</width>
+		<width>93</width>
 	</format>
 	<format>
-		<width>152</width>
+		<width>245</width>
 	</format>
 	<format>
-		<width>130</width>
+		<width>201</width>
 	</format>
 	<format>
-		<width>119</width>
-	</format>
-	<format>
-		<width>107</width>
-	</format>
-	<format>
-		<width>77</width>
+		<width>181</width>
 	</format>
 	<format>
 		<width>200</width>
 	</format>
 	<format>
+		<backColor>#D97706</backColor>
+	</format>
+	<format>
 		<font>0</font>
-		<width>72</width>
-		<fillType>Template</fillType>
+		<horizontalAlignment>Center</horizontalAlignment>
+		<verticalAlignment>Center</verticalAlignment>
+		<textColor>#FFFFFF</textColor>
+		<backColor>#D97706</backColor>
 	</format>
 	<format>
 		<font>1</font>
-	</format>
-	<format>
-		<font>1</font>
-		<fillType>Parameter</fillType>
-	</format>
-	<format>
+		<width>152</width>
+		<horizontalAlignment>Left</horizontalAlignment>
+		<textColor>#64748B</textColor>
 		<fillType>Text</fillType>
 	</format>
 	<format>
-		<font>1</font>
-		<border>0</border>
+		<font>2</font>
+		<horizontalAlignment>Left</horizontalAlignment>
+		<fillType>Template</fillType>
 	</format>
 	<format>
-		<font>1</font>
-		<border>1</border>
+		<font>3</font>
+		<bottomBorder>0</bottomBorder>
+	</format>
+	<format>
+		<bottomBorder>0</bottomBorder>
+	</format>
+	<format>
+		<font>3</font>
+	</format>
+	<format>
+		<font>3</font>
+		<leftBorder>1</leftBorder>
+		<topBorder>1</topBorder>
+		<rightBorder>2</rightBorder>
+		<bottomBorder>2</bottomBorder>
+		<borderColor>#CBD5E1</borderColor>
+		<textColor>#64748B</textColor>
+		<backColor>#EEF2F6</backColor>
+	</format>
+	<format>
+		<font>4</font>
+		<leftBorder>2</leftBorder>
+		<topBorder>1</topBorder>
+		<rightBorder>2</rightBorder>
+		<bottomBorder>2</bottomBorder>
+		<borderColor>#CBD5E1</borderColor>
+		<backColor>#EEF2F6</backColor>
 		<fillType>Parameter</fillType>
 	</format>
 	<format>
-		<font>2</font>
+		<leftBorder>2</leftBorder>
+		<topBorder>1</topBorder>
+		<rightBorder>2</rightBorder>
+		<bottomBorder>2</bottomBorder>
+		<borderColor>#CBD5E1</borderColor>
+		<backColor>#EEF2F6</backColor>
+		<fillType>Text</fillType>
+	</format>
+	<format>
+		<leftBorder>2</leftBorder>
+		<topBorder>1</topBorder>
+		<rightBorder>2</rightBorder>
+		<bottomBorder>2</bottomBorder>
+		<borderColor>#CBD5E1</borderColor>
+		<backColor>#EEF2F6</backColor>
+	</format>
+	<format>
+		<leftBorder>2</leftBorder>
+		<topBorder>1</topBorder>
+		<rightBorder>1</rightBorder>
+		<bottomBorder>2</bottomBorder>
+		<borderColor>#CBD5E1</borderColor>
+		<backColor>#EEF2F6</backColor>
+	</format>
+	<format>
+		<font>3</font>
+		<leftBorder>1</leftBorder>
+		<topBorder>2</topBorder>
+		<rightBorder>2</rightBorder>
+		<bottomBorder>1</bottomBorder>
+		<borderColor>#CBD5E1</borderColor>
+		<textColor>#64748B</textColor>
+		<backColor>#EEF2F6</backColor>
+	</format>
+	<format>
+		<font>4</font>
+		<leftBorder>2</leftBorder>
+		<topBorder>2</topBorder>
+		<rightBorder>2</rightBorder>
+		<bottomBorder>1</bottomBorder>
+		<borderColor>#CBD5E1</borderColor>
+		<backColor>#EEF2F6</backColor>
+		<fillType>Parameter</fillType>
+	</format>
+	<format>
+		<leftBorder>2</leftBorder>
+		<topBorder>2</topBorder>
+		<rightBorder>2</rightBorder>
+		<bottomBorder>1</bottomBorder>
+		<borderColor>#CBD5E1</borderColor>
+		<backColor>#EEF2F6</backColor>
+		<fillType>Text</fillType>
+	</format>
+	<format>
+		<leftBorder>2</leftBorder>
+		<topBorder>2</topBorder>
+		<rightBorder>2</rightBorder>
+		<bottomBorder>1</bottomBorder>
+		<borderColor>#CBD5E1</borderColor>
+		<backColor>#EEF2F6</backColor>
+	</format>
+	<format>
+		<leftBorder>2</leftBorder>
+		<topBorder>2</topBorder>
+		<rightBorder>1</rightBorder>
+		<bottomBorder>1</bottomBorder>
+		<borderColor>#CBD5E1</borderColor>
+		<backColor>#EEF2F6</backColor>
+	</format>
+	<format>
+		<font>3</font>
+		<leftBorder>2</leftBorder>
+		<topBorder>0</topBorder>
+		<rightBorder>2</rightBorder>
+		<bottomBorder>0</bottomBorder>
+		<borderColor>#64748B</borderColor>
+		<horizontalAlignment>Center</horizontalAlignment>
+		<backColor>#F1F5F9</backColor>
+	</format>
+	<format>
+		<font>3</font>
+		<leftBorder>2</leftBorder>
+		<topBorder>0</topBorder>
+		<rightBorder>2</rightBorder>
+		<bottomBorder>0</bottomBorder>
+		<borderColor>#64748B</borderColor>
+		<horizontalAlignment>Left</horizontalAlignment>
+		<backColor>#F1F5F9</backColor>
+	</format>
+	<format>
+		<font>3</font>
+		<leftBorder>2</leftBorder>
+		<topBorder>0</topBorder>
+		<rightBorder>2</rightBorder>
+		<bottomBorder>0</bottomBorder>
+		<borderColor>#64748B</borderColor>
+		<horizontalAlignment>Right</horizontalAlignment>
+		<backColor>#F1F5F9</backColor>
+	</format>
+	<format>
+		<font>3</font>
+		<leftBorder>2</leftBorder>
+		<topBorder>2</topBorder>
+		<rightBorder>2</rightBorder>
+		<bottomBorder>3</bottomBorder>
+		<borderColor>#94A3B8</borderColor>
+		<horizontalAlignment>Center</horizontalAlignment>
+		<fillType>Parameter</fillType>
+	</format>
+	<format>
+		<font>3</font>
+		<leftBorder>2</leftBorder>
+		<topBorder>2</topBorder>
+		<rightBorder>2</rightBorder>
+		<bottomBorder>3</bottomBorder>
+		<borderColor>#94A3B8</borderColor>
+		<horizontalAlignment>Left</horizontalAlignment>
+		<fillType>Parameter</fillType>
+	</format>
+	<format>
+		<font>3</font>
+		<leftBorder>2</leftBorder>
+		<topBorder>2</topBorder>
+		<rightBorder>2</rightBorder>
+		<bottomBorder>3</bottomBorder>
+		<borderColor>#94A3B8</borderColor>
+		<horizontalAlignment>Right</horizontalAlignment>
+		<fillType>Parameter</fillType>
+	</format>
+	<format>
+		<font>3</font>
+		<fillType>Text</fillType>
+	</format>
+	<format>
+		<font>4</font>
+		<leftBorder>3</leftBorder>
+		<topBorder>3</topBorder>
+		<bottomBorder>3</bottomBorder>
+		<borderColor>#FDE68A</borderColor>
+		<width>181</width>
+		<horizontalAlignment>Right</horizontalAlignment>
+		<verticalAlignment>Center</verticalAlignment>
+		<backColor>#FFFBEB</backColor>
+		<fillType>Text</fillType>
+	</format>
+	<format>
+		<font>4</font>
+		<topBorder>3</topBorder>
+		<bottomBorder>3</bottomBorder>
+		<borderColor>#FDE68A</borderColor>
+		<width>181</width>
+		<horizontalAlignment>Right</horizontalAlignment>
+		<verticalAlignment>Center</verticalAlignment>
+		<backColor>#FFFBEB</backColor>
+		<fillType>Template</fillType>
+	</format>
+	<format>
+		<horizontalAlignment>Left</horizontalAlignment>
+	</format>
+	<format>
+		<horizontalAlignment>Center</horizontalAlignment>
 	</format>
 	<format>
 		<width>72</width>
